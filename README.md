@@ -70,6 +70,8 @@ go version
 Run:
 
 ```bash
+git clone https://github.com/ranasen-rat/kali-linux-Go-language-setup.git
+cd kali-linux-Go-language-setup
 chmod +x install-go.sh
 sudo ./install-go.sh
 
